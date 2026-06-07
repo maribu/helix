@@ -2236,12 +2236,12 @@ comment-token = "#"
 indent = { tab-width = 4, unit = "    " }
 rulers = [51, 73]
 text-width = 72
-grammar = "gitcommit"
+grammar = "git-commit"
 language-servers = [ "commit-lsp" ]
 
 [[grammar]]
-name = "gitcommit"
-source = { git = "https://github.com/gbprod/tree-sitter-gitcommit", rev = "49715a9e6f19ce3d33b875aacdd6ad8ddaee0ffe" }
+name = "git-commit"
+source = { git = "https://github.com/maribu/tree-sitter-git-commit", rev = "88e654b0c69167a42a511a226614fb95a6e59f0d6695ab54a6a3cce399ba5813" }
 
 [[language]]
 name = "git-notes"
