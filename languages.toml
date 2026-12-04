@@ -5670,3 +5670,16 @@ indent = { tab-width = 4, unit = "    " }
 [[grammar]]
 name = "doxygen"
 source = { git = "https://github.com/maribu/tree-sitter-doxygen.git", rev = "759e6d8be6cd681ee961f0ea98620dced683182f" }
+
+[[language]]
+name = "tree_sitter_tests"
+scope = "source.tree_sitter_tests"
+injection-regex = "tree_sitter_tests"
+file-types = [
+  { glob = "test/corpus/*.txt" },
+]
+indent = { tab-width = 2, unit = "  " }
+
+[[grammar]]
+name = "tree_sitter_tests"
+source = { git = "https://github.com/maribu/tree-sitter-tree-sitter-tests.git", rev = "a26e1bcece74dfaf4fb18e31e2b8cd734c1afe7c225f7fd932631f15bcfeb875" }
